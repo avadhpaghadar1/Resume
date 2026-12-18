@@ -24,7 +24,11 @@ export default function Greeting(props) {
               )}
               <p
                 className="greeting-text-p subTitle"
-                style={{ color: theme.secondaryText }}
+                style={{
+                  color: theme.secondaryText,
+                  fontSize: "22px",
+                  lineHeight: "26px",
+                }}
               >
                 {greeting.subTitle}
               </p>
