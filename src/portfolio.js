@@ -23,18 +23,11 @@ const greeting = {
   logo_name: "Avadh Paghadar",
   nickname: "",
   subTitle:
-    "Software Engineer | AI Engineering & Evaluation | SaaS, CRM & Automation",
+    "Software Engineer with 3+ years of development experience across internship and professional roles, specializing in backend development, application architecture, REST APIs, CRM/SaaS platforms, database management, and third-party integrations. Experienced in independently designing application architecture and developing maintainable software solutions using PHP, Python, JavaScript, Laravel, React.js, Node.js, and MySQL. Additional experience in coding-agent benchmark tasks, reference solutions, test validation, and AI output evaluation through Snorkel AI qualification and evaluation exercises. Familiar with AI API experimentation and machine-learning fundamentals.",
   resumeLink: "./Avadh_Paghadar_AI_Engineering.pdf",
   portfolio_repository: "",
   githubProfile: "https://github.com/avadhpaghadar1/",
   linkedinProfile: "https://www.linkedin.com/in/avadh-paghadar-92a074271/",
-};
-
-const professionalSummary = {
-  title: "Professional Summary",
-  description:
-    "Software Engineer with 3+ years of development experience across internship and professional roles, specializing in backend development, application architecture, REST APIs, CRM/SaaS platforms, database management, and third-party integrations. Experienced in independently designing application architecture and developing maintainable software solutions using PHP, Python, JavaScript, Laravel, React.js, Node.js, and MySQL. Additional experience in coding-agent benchmark tasks, reference solutions, test validation, and AI output evaluation through Snorkel AI qualification and evaluation exercises. Familiar with AI API experimentation and machine-learning fundamentals.",
-  languages: ["English", "Hindi", "Gujarati"],
 };
 
 const socialMediaLinks = [
@@ -65,27 +58,13 @@ const skills = {
       title: "Software Engineering & AI Evaluation",
       fileName: "FullStackImg",
       skills: [
-        "Programming — Python, PHP, JavaScript, TypeScript",
-        "Frameworks & Databases — Laravel, CodeIgniter, React.js, Node.js, Express.js, MySQL, MongoDB",
-        "Software Development & Architecture — Backend Engineering, Full-Stack Application Development, REST API Design, MVC Architecture, Database Design, Application Architecture, Authentication, Authorization, Debugging, Performance Optimization",
-        "AI Engineering & Integration — AI Application Development, LLM Integration, OpenAI API, AI-Assisted Workflows, API-Based AI Integration, Intelligent Automation",
-        "AI Evaluation & Benchmarking — Coding-Agent Evaluation, Benchmark Development, Reference Solutions, Task Specification, Evaluation Rubrics, LLM Quality Assessment, Agent Tool-Use Evaluation, Test Validation, Failure Analysis",
-        "Testing, DevOps & Integrations — Docker, Git, GitHub, Linux/WSL, Harbor, Postman, Automated Testing, Regression Testing, CI/CD, GitHub Actions, AWS, Stripe, Quickbase",
+        "Designing maintainable backend and full-stack applications, REST APIs, and database-driven workflows with careful architecture, secure access, and performance in mind.",
+        "Building CRM/SaaS features and business automation workflows, connecting systems through payment, CRM, and third-party integrations.",
+        "Experimenting with AI APIs and integrating LLM capabilities into applications and intelligent workflows.",
+        "Creating coding-agent benchmark tasks, reference solutions, acceptance criteria, and evaluation rubrics, then validating agent behavior against tests and baselines.",
+        "Investigating failure patterns, debugging issues, optimizing applications, and supporting testing, CI/CD, and production troubleshooting.",
       ],
-      softwareSkills: [
-        { skillName: "Python", fontAwesomeClassname: "logos-python" },
-        { skillName: "PHP", fontAwesomeClassname: "logos-php" },
-        { skillName: "Laravel", fontAwesomeClassname: "logos-laravel" },
-        { skillName: "JavaScript", fontAwesomeClassname: "logos-javascript" },
-        { skillName: "TypeScript", fontAwesomeClassname: "logos-typescript" },
-        { skillName: "React", fontAwesomeClassname: "logos-react" },
-        { skillName: "Node.js", fontAwesomeClassname: "logos-nodejs" },
-        { skillName: "Express.js", fontAwesomeClassname: "logos-express" },
-        { skillName: "Docker", fontAwesomeClassname: "logos-docker-icon" },
-        { skillName: "Git", fontAwesomeClassname: "logos-git-icon" },
-        { skillName: "MySQL", fontAwesomeClassname: "logos-mysql" },
-        { skillName: "MongoDB", fontAwesomeClassname: "logos-mongodb" },
-      ],
+      softwareSkills: [],
     },
   ],
 };
@@ -200,7 +179,7 @@ const experience = {
 const projectsHeader = {
   title: "Projects",
   description:
-    "Software engineering, coding-agent benchmark development, and AI evaluation work.",
+    "Selected work in coding-agent benchmarking, AI evaluation, and application development.",
   avatar_image_path: "projects_image.svg",
 };
 
@@ -212,7 +191,7 @@ const projects = {
       id: "proj-1",
       name: "Coding-Agent Benchmark Development & Evaluation",
       description:
-        "Snorkel AI — Terminus 2nd Edition qualification and task submissions. Developed task specifications, expected behavior, environment setup, reference implementations, and acceptance criteria. Executed agent evaluation workflows with Docker, Git, and Harbor against reference solutions and no-op baselines. Evaluated implementation correctness, task compliance, regression behavior, verifier reliability, and automated test coverage. Investigated task ambiguity and agent failure patterns, including incomplete implementations and incorrect behavior in a JavaScript/TypeScript graph-component task.",
+        "Qualified for Snorkel AI's Terminus 2nd Edition and submitted coding-agent benchmark tasks. Defined task requirements, expected behavior, environment setup, reference implementations, and acceptance criteria. Ran Docker, Git, and Harbor evaluation workflows against reference solutions and no-op baselines; assessed correctness, task compliance, regression behavior, verifier reliability, and automated test coverage. Analyzed ambiguous tasks and failure patterns, including incomplete or incorrect implementations in a JavaScript/TypeScript graph-component task.",
       url: "",
       languages: [
         { name: "Docker", iconifyClass: "logos-docker-icon" },
@@ -223,7 +202,7 @@ const projects = {
       id: "proj-2",
       name: "AI Agent Evaluation & Rubric Exercises",
       description:
-        "Dynamo / OpenClaw / Atlas training and practice. Assessed task understanding, action selection, tool usage, output correctness, and task completion; applied structured criteria to identify reasoning inconsistencies, incorrect assumptions, incomplete outputs, and verification failures.",
+        "Training and practice with Dynamo, OpenClaw, and Atlas. Evaluated agent performance across task understanding, action selection, tool use, output correctness, and task completion. Applied structured evaluation criteria to identify reasoning inconsistencies, incorrect assumptions, incomplete outputs, and verification failures.",
       url: "",
       languages: [],
     },
@@ -231,7 +210,7 @@ const projects = {
       id: "proj-3",
       name: "Document Management System",
       description:
-        "Designed and developed a document management application with REST APIs, role-based authorization, document search, and automated workflows. Implemented secure access controls, input validation, and maintainable backend functionality. (Laravel, MySQL)",
+        "Designed and built a Laravel and MySQL document-management application with REST APIs, document search, role-based authorization, and automated workflows. Implemented secure access controls, input validation, and maintainable backend functionality.",
       url: "",
       languages: [
         { name: "Laravel", iconifyClass: "logos-laravel" },
@@ -287,7 +266,6 @@ export {
   settings,
   seo,
   greeting,
-  professionalSummary,
   socialMediaLinks,
   skills,
   competitiveSites,

@@ -2,7 +2,7 @@ import React from "react";
 import "./Greeting.css";
 import SocialMedia from "../../components/socialMedia/SocialMedia";
 import Button from "../../components/button/Button";
-import { greeting, professionalSummary } from "../../portfolio";
+import { greeting } from "../../portfolio";
 import { Fade } from "react-reveal";
 import FeelingProud from "./FeelingProud";
 
@@ -58,31 +58,6 @@ export default function Greeting(props) {
             <FeelingProud theme={theme} />
           </div>
         </div>
-        <section
-          className="professional-summary"
-          aria-labelledby="professional-summary-title"
-        >
-          <h2
-            id="professional-summary-title"
-            className="professional-summary-title"
-            style={{ color: theme.text }}
-          >
-            {professionalSummary.title}
-          </h2>
-          <p
-            className="professional-summary-text"
-            style={{ color: theme.secondaryText }}
-          >
-            {professionalSummary.description}
-          </p>
-          <p
-            className="professional-summary-languages"
-            style={{ color: theme.secondaryText }}
-          >
-            <strong>Languages:</strong>{" "}
-            {professionalSummary.languages.join(", ")}
-          </p>
-        </section>
       </div>
     </Fade>
   );

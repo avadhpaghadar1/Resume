@@ -42,9 +42,11 @@ class SkillSection extends Component {
                     {skill.title}
                   </h1>
                 </Fade>
-                <Fade right duration={1500}>
-                  <SoftwareSkill logos={skill.softwareSkills} />
-                </Fade>
+                {skill.softwareSkills.length > 0 && (
+                  <Fade right duration={1500}>
+                    <SoftwareSkill logos={skill.softwareSkills} />
+                  </Fade>
+                )}
                 <Fade right duration={2000}>
                   <div>
                     {skill.skills.map((skillSentence, i) => {
