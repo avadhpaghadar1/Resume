@@ -9,7 +9,7 @@ const settings = {
 const seo = {
   title: "Avadh Paghadar | Software Engineer | AI Engineering & Evaluation",
   description:
-    "Software Engineer with 3+ years of development experience across backend development, application architecture, REST APIs, CRM/SaaS platforms, databases, and integrations. Experienced with PHP, Python, JavaScript, Laravel, React.js, Node.js, MySQL, coding-agent benchmarks, and AI output evaluation.",
+    "Software Engineer with 3+ years across internship and professional roles, specializing in backend engineering, application architecture, REST APIs, CRM/SaaS platforms, and third-party integrations. Experienced with PHP, Python, JavaScript, Laravel, React.js, Node.js, MySQL, coding-agent evaluation, AI API experimentation, and machine-learning fundamentals.",
   og: {
     title: "Avadh Paghadar | Software Engineer | AI Engineering & Evaluation",
     type: "website",
@@ -23,11 +23,18 @@ const greeting = {
   logo_name: "Avadh Paghadar",
   nickname: "",
   subTitle:
-    "Software Engineer | AI Engineering & Evaluation | SaaS, CRM & Automation. 3+ years of development experience building maintainable software with PHP, Python, JavaScript, Laravel, React.js, Node.js, and MySQL, alongside coding-agent benchmarking and AI output evaluation.",
+    "Software Engineer | AI Engineering & Evaluation | SaaS, CRM & Automation",
   resumeLink: "./Avadh_Paghadar_AI_Engineering.pdf",
   portfolio_repository: "",
   githubProfile: "https://github.com/avadhpaghadar1/",
   linkedinProfile: "https://www.linkedin.com/in/avadh-paghadar-92a074271/",
+};
+
+const professionalSummary = {
+  title: "Professional Summary",
+  description:
+    "Software Engineer with 3+ years of development experience across internship and professional roles, specializing in backend development, application architecture, REST APIs, CRM/SaaS platforms, database management, and third-party integrations. Experienced in independently designing application architecture and developing maintainable software solutions using PHP, Python, JavaScript, Laravel, React.js, Node.js, and MySQL. Additional experience in coding-agent benchmark tasks, reference solutions, test validation, and AI output evaluation through Snorkel AI qualification and evaluation exercises. Familiar with AI API experimentation and machine-learning fundamentals.",
+  languages: ["English", "Hindi", "Gujarati"],
 };
 
 const socialMediaLinks = [
@@ -117,7 +124,7 @@ const certifications = {
       title: "HackerRank",
       subtitle: "Software Engineer",
       logo_path: "hackerrank.png",
-      alt_name: "Hackerrank",
+      alt_name: "HackerRank",
       descriptions: ["⚡ HackerRank Software Engineer certification."],
       website_link: "https://www.hackerrank.com/certificates/4441773a814c",
       certificate_link: "https://www.hackerrank.com/certificates/4441773a814c",
@@ -126,7 +133,7 @@ const certifications = {
       title: "HackerRank",
       subtitle: "Frontend Developer",
       logo_path: "hackerrank.png",
-      alt_name: "Hackerrank",
+      alt_name: "HackerRank",
       descriptions: ["⚡ HackerRank Frontend Developer certification."],
       website_link: "https://www.hackerrank.com/certificates/c78db2d63564",
       certificate_link: "https://www.hackerrank.com/certificates/c78db2d63564",
@@ -205,7 +212,7 @@ const projects = {
       id: "proj-1",
       name: "Coding-Agent Benchmark Development & Evaluation",
       description:
-        "Snorkel AI — Terminus 2nd Edition qualification and task submissions. Developed benchmark task specifications, expected behavior, environment setup, reference implementations, and acceptance criteria; evaluated implementation correctness, task compliance, regression behavior, verifier reliability, and test coverage against reference solutions and no-op baselines using Docker, Git, and Harbor. Investigated task ambiguity and agent failure patterns, including a JavaScript/TypeScript graph-component task.",
+        "Snorkel AI — Terminus 2nd Edition qualification and task submissions. Developed task specifications, expected behavior, environment setup, reference implementations, and acceptance criteria. Executed agent evaluation workflows with Docker, Git, and Harbor against reference solutions and no-op baselines. Evaluated implementation correctness, task compliance, regression behavior, verifier reliability, and automated test coverage. Investigated task ambiguity and agent failure patterns, including incomplete implementations and incorrect behavior in a JavaScript/TypeScript graph-component task.",
       url: "",
       languages: [
         { name: "Docker", iconifyClass: "logos-docker-icon" },
@@ -280,6 +287,7 @@ export {
   settings,
   seo,
   greeting,
+  professionalSummary,
   socialMediaLinks,
   skills,
   competitiveSites,
