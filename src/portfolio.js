@@ -7,13 +7,13 @@ const settings = {
 
 //SEO Related settings
 const seo = {
-  title: "Avadh Paghadar | Software Engineer & AI Evaluator",
+  title: "Avadh Paghadar | Software Engineer | AI Engineering & Evaluation",
   description:
-    "Software Engineer with 2+ years of experience in Laravel, React.js, Node.js, PHP, Python, REST APIs, SaaS platforms, Docker, and automated testing. Experienced in AI coding evaluation and agent benchmarking, including coding-agent task design, rubric-based assessment, Harbor workflows, and reference solution validation.",
+    "Software Engineer with 3+ years of development experience across backend development, application architecture, REST APIs, CRM/SaaS platforms, databases, and integrations. Experienced with PHP, Python, JavaScript, Laravel, React.js, Node.js, MySQL, coding-agent benchmarks, and AI output evaluation.",
   og: {
-    title: "Avadh Paghadar | Portfolio",
+    title: "Avadh Paghadar | Software Engineer | AI Engineering & Evaluation",
     type: "website",
-    url: "",
+    url: "https://avadhpaghadar1.github.io/Resume",
   },
 };
 
@@ -23,7 +23,7 @@ const greeting = {
   logo_name: "Avadh Paghadar",
   nickname: "",
   subTitle:
-    "Software Engineer with 2+ years of professional experience in backend development, REST APIs, SaaS platforms, and automation. Skilled in Python, PHP, JavaScript, Laravel, MySQL, Docker, Git, automated testing, and AI coding-agent evaluation. Experienced with benchmark design, rubric-based assessment, Harbor workflows, and reference solution validation.",
+    "Software Engineer | AI Engineering & Evaluation | SaaS, CRM & Automation. 3+ years of development experience building maintainable software with PHP, Python, JavaScript, Laravel, React.js, Node.js, and MySQL, alongside coding-agent benchmarking and AI output evaluation.",
   resumeLink: "./Avadh_Paghadar_AI_Engineering.pdf",
   portfolio_repository: "",
   githubProfile: "https://github.com/avadhpaghadar1/",
@@ -58,17 +58,22 @@ const skills = {
       title: "Software Engineering & AI Evaluation",
       fileName: "FullStackImg",
       skills: [
-        "⚡ Developing Laravel, React.js, Node.js, Python, PHP, REST API, and SaaS solutions",
-        "⚡ Designing coding-agent benchmark tasks with explicit instructions, reference solutions, and acceptance tests",
-        "⚡ Evaluating agent actions, tool use, reasoning quality, edge cases, and automated test coverage",
+        "Programming — Python, PHP, JavaScript, TypeScript",
+        "Frameworks & Databases — Laravel, CodeIgniter, React.js, Node.js, Express.js, MySQL, MongoDB",
+        "Software Development & Architecture — Backend Engineering, Full-Stack Application Development, REST API Design, MVC Architecture, Database Design, Application Architecture, Authentication, Authorization, Debugging, Performance Optimization",
+        "AI Engineering & Integration — AI Application Development, LLM Integration, OpenAI API, AI-Assisted Workflows, API-Based AI Integration, Intelligent Automation",
+        "AI Evaluation & Benchmarking — Coding-Agent Evaluation, Benchmark Development, Reference Solutions, Task Specification, Evaluation Rubrics, LLM Quality Assessment, Agent Tool-Use Evaluation, Test Validation, Failure Analysis",
+        "Testing, DevOps & Integrations — Docker, Git, GitHub, Linux/WSL, Harbor, Postman, Automated Testing, Regression Testing, CI/CD, GitHub Actions, AWS, Stripe, Quickbase",
       ],
       softwareSkills: [
         { skillName: "Python", fontAwesomeClassname: "logos-python" },
         { skillName: "PHP", fontAwesomeClassname: "logos-php" },
         { skillName: "Laravel", fontAwesomeClassname: "logos-laravel" },
         { skillName: "JavaScript", fontAwesomeClassname: "logos-javascript" },
+        { skillName: "TypeScript", fontAwesomeClassname: "logos-typescript" },
         { skillName: "React", fontAwesomeClassname: "logos-react" },
         { skillName: "Node.js", fontAwesomeClassname: "logos-nodejs" },
+        { skillName: "Express.js", fontAwesomeClassname: "logos-express" },
         { skillName: "Docker", fontAwesomeClassname: "logos-docker-icon" },
         { skillName: "Git", fontAwesomeClassname: "logos-git-icon" },
         { skillName: "MySQL", fontAwesomeClassname: "logos-mysql" },
@@ -86,20 +91,20 @@ const competitiveSites = {
 const degrees = {
   degrees: [
     {
-      title: "Atmiya University, Rajkot",
-      subtitle: "M.Sc. (Information Technology)",
+      title: "Atmiya University",
+      subtitle: "M.Sc. Information Technology",
       logo_path: "atmiya.png",
       alt_name: "Atmiya University",
-      duration: "2024 - 2026",
+      duration: "2024 – 2026",
       descriptions: ["⚡ M.Sc. in Information Technology."],
       website_link: "",
     },
     {
-      title: "Darshan University, Rajkot",
-      subtitle: "B.Sc. (Information Technology)",
+      title: "Darshan University",
+      subtitle: "B.Sc. Information Technology",
       logo_path: "darshan.png",
       alt_name: "Darshan University",
-      duration: "2021 - 2024",
+      duration: "2021 – 2024",
       descriptions: ["⚡ Completed B.Sc. in Information Technology."],
       website_link: "",
     },
@@ -109,35 +114,20 @@ const degrees = {
 const certifications = {
   certifications: [
     {
-      title: "Snorkel AI",
-      subtitle: "Terminus 2nd Edition - Coding-Agent Benchmarking",
-      logo_path: "snorkel.svg",
-      alt_name: "Snorkel AI",
-      descriptions: [
-        "⚡ Cleared Terminus 2nd Edition qualification and prepared coding-agent benchmark tasks.",
-      ],
-      website_link: "",
-      certificate_link: "",
-    },
-    {
-      title: "Hackerrank",
+      title: "HackerRank",
       subtitle: "Software Engineer",
       logo_path: "hackerrank.png",
       alt_name: "Hackerrank",
-      descriptions: [
-        "⚡ Completed Hackerrank certification for Software Engineer.",
-      ],
+      descriptions: ["⚡ HackerRank Software Engineer certification."],
       website_link: "https://www.hackerrank.com/certificates/4441773a814c",
       certificate_link: "https://www.hackerrank.com/certificates/4441773a814c",
     },
     {
-      title: "Hackerrank",
-      subtitle: "Frontend Developer (React)",
+      title: "HackerRank",
+      subtitle: "Frontend Developer",
       logo_path: "hackerrank.png",
       alt_name: "Hackerrank",
-      descriptions: [
-        "⚡ Completed Hackerrank certification for Frontend Developer (React).",
-      ],
+      descriptions: ["⚡ HackerRank Frontend Developer certification."],
       website_link: "https://www.hackerrank.com/certificates/c78db2d63564",
       certificate_link: "https://www.hackerrank.com/certificates/c78db2d63564",
     },
@@ -149,7 +139,7 @@ const experience = {
   title: "Experience",
   subtitle: "Work and Internship",
   description:
-    "Hands-on experience delivering web applications, integrations, and performance improvements across full stack roles.",
+    "Professional experience in software engineering, CRM/SaaS applications, backend services, REST APIs, and web development.",
   header_image_path: "experience.svg",
   sections: [
     {
@@ -157,36 +147,25 @@ const experience = {
       work: true,
       experiences: [
         {
-          title: "AI Coding Evaluation & Agent Benchmarking",
-          company: "Snorkel AI - Terminus 2nd Edition",
-          company_url: "",
-          logo_path: "snorkel.svg",
-          duration: "2026",
-          location: "Remote",
-          description:
-            "• Prepared coding-agent benchmark tasks with explicit instructions, reference implementations, environment setup, and acceptance checks.\n• Reviewed Harbor evaluation workflows using Docker and Git.\n• Analyzed reference-agent and no-op baseline results for ambiguity, verifier failures, and test coverage gaps.",
-          color: "#0F172A",
-        },
-        {
           title: "Software Engineer",
           company: "CRM Punch",
           company_url: "",
           logo_path: "crmpunch.png",
-          duration: "Apr 2025 - Present",
-          location: "Ahmedabad, Gujarat, India",
+          duration: "04/2025 – Present",
+          location: "",
           description:
-            "• Developed Laravel, React.js, and Node.js features, REST APIs, and business automation for CRM/SaaS applications supporting 10,000+ active users.\n• Integrated Quickbase, Stripe, and third-party systems with secure validation and authorization workflows.\n• Optimized MySQL queries and backend services, improving API response time by up to 35%.\n• Supported Docker deployments, CI/CD, troubleshooting, and production monitoring.",
+            "• Develop and maintain CRM/SaaS applications, backend services, REST APIs, and business automation workflows.\n• Contribute to CRM and AI-related software projects, implementing application features and supporting business process automation.\n• Develop application features using PHP, Laravel, JavaScript, React.js, Node.js, and MySQL.\n• Implement third-party integrations, application logic, authentication, authorization, and database-driven workflows.\n• Optimize backend services and MySQL queries, contributing to API response-time improvements of up to 35%; support Docker, CI/CD, and production troubleshooting.",
           color: "#334155",
         },
         {
           title: "Full Stack Developer (LAMP Stack)",
-          company: "Techxperts, Rajkot",
+          company: "Techxperts",
           company_url: "",
           logo_path: "techxperts.png",
-          duration: "Apr 2024 - Apr 2025",
-          location: "Rajkot, Gujarat, India",
+          duration: "04/2024 – 04/2025",
+          location: "",
           description:
-            "• Built and maintained web applications using Laravel, MySQL, React, and Livewire.\n• Integrated third-party services like Stripe and QuickBase CRM.\n• Improved performance via query optimization, caching, and bug fixes.",
+            "• Developed and maintained PHP-based applications using Laravel, CodeIgniter, and MySQL.\n• Built backend modules, REST APIs, database-driven functionality, and reusable business logic using MVC architecture.\n• Integrated Stripe, Quickbase, and external APIs to support payment processing and business workflows.\n• Performed debugging, SQL optimization, application testing, and deployment support.",
           color: "#1E293B",
         },
       ],
@@ -199,10 +178,10 @@ const experience = {
           company: "Agendeas Solution LLP",
           company_url: "",
           logo_path: "agendeas.png",
-          duration: "Nov 2023 - Feb 2024",
-          location: "Rajkot, Gujarat, India",
+          duration: "11/2023 – 02/2024",
+          location: "",
           description:
-            "• Worked on real-world project development cycles.\n• Integrated REST APIs into React applications for real-time data.\n• Enhanced UI and overall user experience.",
+            "• Developed MERN applications using MongoDB, Express.js, React.js, and Node.js.\n• Contributed to web application features, frontend-backend integration, REST API testing, debugging, and application development.",
           color: "#475569",
         },
       ],
@@ -214,7 +193,7 @@ const experience = {
 const projectsHeader = {
   title: "Projects",
   description:
-    "Selected software and AI engineering work across Laravel, React.js, Python, Node.js, MySQL, Docker, and CRM integrations.",
+    "Software engineering, coding-agent benchmark development, and AI evaluation work.",
   avatar_image_path: "projects_image.svg",
 };
 
@@ -224,59 +203,31 @@ const projects = {
   data: [
     {
       id: "proj-1",
-      name: "MoveWithCitizen",
+      name: "Coding-Agent Benchmark Development & Evaluation",
       description:
-        "Contributed to a U.S. rental property-management application, including business workflows, backend integrations, AWS deployment, Docker, and access-control improvements. (Laravel, React.js, MySQL, Quickbase)",
+        "Snorkel AI — Terminus 2nd Edition qualification and task submissions. Developed benchmark task specifications, expected behavior, environment setup, reference implementations, and acceptance criteria; evaluated implementation correctness, task compliance, regression behavior, verifier reliability, and test coverage against reference solutions and no-op baselines using Docker, Git, and Harbor. Investigated task ambiguity and agent failure patterns, including a JavaScript/TypeScript graph-component task.",
       url: "",
       languages: [
-        { name: "Laravel", iconifyClass: "logos-laravel" },
-        { name: "React", iconifyClass: "logos-react" },
-        { name: "MySQL", iconifyClass: "logos-mysql" },
+        { name: "Docker", iconifyClass: "logos-docker-icon" },
+        { name: "Git", iconifyClass: "logos-git-icon" },
       ],
     },
     {
       id: "proj-2",
-      name: "E-commerce Platform",
+      name: "AI Agent Evaluation & Rubric Exercises",
       description:
-        "Worked on payment integration, checkout workflows, and backend/frontend optimization for an e-commerce system. (Laravel, React.js, MySQL, Stripe)",
+        "Dynamo / OpenClaw / Atlas training and practice. Assessed task understanding, action selection, tool usage, output correctness, and task completion; applied structured criteria to identify reasoning inconsistencies, incorrect assumptions, incomplete outputs, and verification failures.",
       url: "",
-      languages: [
-        { name: "React", iconifyClass: "logos-react" },
-        { name: "Node.js", iconifyClass: "logos-nodejs" },
-        { name: "MongoDB", iconifyClass: "logos-mongodb" },
-      ],
+      languages: [],
     },
     {
       id: "proj-3",
       name: "Document Management System",
       description:
-        "Designed and developed document storage, REST APIs, search, role-based authorization, secure access, and automated workflows. (Laravel, MySQL)",
+        "Designed and developed a document management application with REST APIs, role-based authorization, document search, and automated workflows. Implemented secure access controls, input validation, and maintainable backend functionality. (Laravel, MySQL)",
       url: "",
       languages: [
         { name: "Laravel", iconifyClass: "logos-laravel" },
-        { name: "MySQL", iconifyClass: "logos-mysql" },
-      ],
-    },
-    {
-      id: "proj-4",
-      name: "Cirus Defense",
-      description:
-        "Improved application stability and performance through MySQL query optimization, caching, and Laravel refactoring. (Laravel, MySQL)",
-      url: "",
-      languages: [
-        { name: "Laravel", iconifyClass: "logos-laravel" },
-        { name: "MySQL", iconifyClass: "logos-mysql" },
-      ],
-    },
-    {
-      id: "proj-5",
-      name: "Conmap.co.uk",
-      description:
-        "Developed and maintained core modules for property listings and management; improved performance and reliability; implemented secure workflows for property managers and tenants. (Laravel, MySQL, React, Livewire)",
-      url: "",
-      languages: [
-        { name: "Laravel", iconifyClass: "logos-laravel" },
-        { name: "React", iconifyClass: "logos-react" },
         { name: "MySQL", iconifyClass: "logos-mysql" },
       ],
     },
@@ -299,7 +250,7 @@ const contactPageData = {
     title: "Contact Me",
     profile_image_path: "Profile.png",
     description:
-      "Feel free to reach out for Software Engineer, AI coding evaluation, or technical collaboration opportunities.",
+      "Software Engineer focused on AI engineering and evaluation, SaaS, CRM, and automation.",
   },
   blogSection: {
     title: "",
